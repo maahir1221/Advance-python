@@ -1,0 +1,16 @@
+-- use employees
+-- create table info(ID int PRIMARY KEY, Name VARCHAR(50), Age int)
+-- insert into info VALUES (1, 'Maahir', 18)
+-- insert into info VALUES (2, 'Kishan', 17)
+-- insert into info VALUES (3, 'Shyam', 17)
+-- insert into info VALUES (4, 'Arth', 17)
+-- insert into info VALUES (5, 'Aditya', 19)
+-- insert into info VALUES (6, 'Daksh', 19)
+-- select * from info
+-- SET SQL_SAFE_UPDATES = 0;
+-- UPDATE info set name="Priyanshi", age=19 where id=2
+-- SET SQL_SAFE_UPDATES = 0;
+-- UPDATE info set name="Yukti", age=18 where id=3
+-- SET SQL_SAFE_UPDATES = 0;
+-- UPDATE info set age=18 where id=5
+SELECT * FROM info

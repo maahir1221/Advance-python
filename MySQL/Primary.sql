@@ -1,0 +1,19 @@
+-- create database employees 
+-- use employees
+-- CREATE TABLE empl(id int not null ,name varchar(50) , age int)
+-- INSERT into empl VALUE(1, "Vivan", 19)
+-- INSERT into empl VALUE(2, "Maahir", 18)
+-- INSERT into empl VALUE(3, "Ryan", 18)
+-- INSERT into empl VALUE(4, "Prisha", 17)
+-- INSERT into empl VALUE(5, "Daksh", 19)
+-- INSERT into empl VALUE(6, "Rudra", 18)
+-- SELECT * from empl
+-- SET SQL_SAFE_UPDATES = 0;
+-- UPDATE empl set name="Priyanshi" where id=1
+-- SELECT * FROM empl
+ -- CREATE TABLE mbb(id int PRIMARY KEY ,name varchar(50) , age int CHECK (age>18) ,city varchar(50) DEFAULT 'ahemdabad')
+-- INSERT INTO bm VALUE(1,"meshwa",20,"vxdxg")
+-- INSERT INTO bm VALUE(2,"meshwa",20,'sfesfdf')
+-- INSERT INTO bm VALUE(3,"meshwa",20,'')
+-- INSERT INTO bm (id,name,age)VALUE(4,"zalak",23)
+SELECT * from bm

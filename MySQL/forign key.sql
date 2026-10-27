@@ -1,0 +1,6 @@
+-- CREATE DATABASE m
+-- use m
+-- CREATE TABLE departments (dept_id INT AUTO_INCREMENT PRIMARY KEY,dept_name VARCHAR(100) NOT NULL);
+-- CREATE TABLE employees (emp_id INT AUTO_INCREMENT PRIMARY KEY, emp_name VARCHAR(100) NOT NULL, dept_id INT, FOREIGN KEY (dept_id) REFERENCES departments(dept_id));
+-- CREATE TABLE projects (project_id INT AUTO_INCREMENT PRIMARY KEY, project_name VARCHAR(100) NOT NULL, emp_id INT, FOREIGN KEY (emp_id) REFERENCES employees(emp_id));
+-- CREATE TABLE tasks (task_id INT AUTO_INCREMENT PRIMARY KEY, task_name VARCHAR(100) NOT NULL, project_id INT, FOREIGN KEY (project_id) REFERENCES projects(project_id));
